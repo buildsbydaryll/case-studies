@@ -1,6 +1,8 @@
 # Case studies
 
-Short write-ups of real project work before launch. I explain what went wrong, what I chose, how I checked it, and what I traded away. I leave out identifying details and rewrite each snippet for the case study.
+Short write-ups of real project work before launch. I explain what went wrong, what I chose, how I checked it, and what I traded away. 
+
+I leave out identifying details and rewrite each snippet for the case study.
 
 | Case study | In one line |
 |---|---|
